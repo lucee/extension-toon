@@ -10,8 +10,7 @@
 
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-		<maven.compiler.source>11</maven.compiler.source>
-		<maven.compiler.target>11</maven.compiler.target>
+		<maven.compiler.release>11</maven.compiler.release>
 		<goal>install</goal>
 		<id>A1B2C3D4-E5F6-7890-ABCDEF1234567890</id>
 		<bundlename>toon.extension</bundlename>
